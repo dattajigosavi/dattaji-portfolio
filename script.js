@@ -52,47 +52,51 @@ if (currentYear) {
 
 const academicData = {
 
-    education: {
-        title: "Education",
-        icon: "🎓",
-        description: "My educational background and academic journey.",
-        cards: [
-
-            {
-                category: "Postgraduate",
-                title: "M.Tech — Artificial Intelligence & Data Science",
-                subtitle: "Currently Pursuing",
-                description:
-                    "Postgraduate studies focused on Artificial Intelligence, Data Science and emerging intelligent technologies."
-            },
-
-            {
-                category: "Undergraduate",
-                title: "Bachelor of Engineering",
-                subtitle: "Electronics & Telecommunication Engineering",
-                description:
-                    "Fr. Conceicao Rodrigues Institute of Technology, University of Mumbai.",
-                extra: "June 2021 · CGPI 9.14 · 82.24%"
-            },
-
-            {
-                category: "Higher Secondary",
-                title: "HSC",
-                subtitle: "85.6%",
-                description:
-                    "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur."
-            },
-
-            {
-                category: "Secondary",
-                title: "SSC",
-                subtitle: "CGPA 9.6",
-                description:
-                    "CBSE."
-            }
-
-        ]
-    },
+    
+      education: {
+          title: "Education",
+          icon: "🎓",
+          description: "Academic qualifications and the journey that shaped my engineering background.",
+          cards: [
+      
+              {
+                  category: "Postgraduate · Ongoing",
+                  title: "M.Tech — Artificial Intelligence & Data Science",
+                  subtitle: "Currently Pursuing",
+                  description:
+                      "Advanced studies in Artificial Intelligence and Data Science, exploring intelligent systems, machine learning and emerging technologies.",
+                  extra: "Postgraduate Studies"
+              },
+      
+              {
+                  category: "Bachelor of Engineering",
+                  title: "Electronics & Telecommunication Engineering",
+                  subtitle: "Fr. Conceicao Rodrigues Institute of Technology",
+                  description:
+                      "Completed Bachelor of Engineering in Electronics & Telecommunication Engineering under the University of Mumbai.",
+                  extra: "June 2021 · CGPI 9.14 · 82.24%"
+              },
+      
+              {
+                  category: "Higher Secondary · HSC",
+                  title: "Higher Secondary Education",
+                  subtitle: "85.6%",
+                  description:
+                      "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur.",
+                  extra: "HSC"
+              },
+      
+              {
+                  category: "Secondary · SSC",
+                  title: "Secondary School Education",
+                  subtitle: "CGPA 9.6",
+                  description:
+                      "Completed secondary school education under the CBSE curriculum.",
+                  extra: "CBSE"
+              }
+      
+          ]
+      },
 
 
     research: {
