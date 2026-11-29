@@ -1414,6 +1414,7 @@ button {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    align-items: stretch;
 }
 
 /* CERTIFICATE CARD */
@@ -1424,6 +1425,8 @@ button {
     border-radius: 22px;
     overflow: hidden;
     box-shadow: var(--shadow-soft);
+    display: flex;
+    flex-direction: column;
     transition: transform 0.35s ease,
                 box-shadow 0.35s ease,
                 border-color 0.35s ease;
@@ -1438,17 +1441,21 @@ button {
 /* CERTIFICATE IMAGE */
 
 .certificate-image-link {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     overflow: hidden;
     background: #f0f2eb;
     position: relative;
     padding: 6px;
+    height: 130px;
+    flex-shrink: 0;
 }
 
 .certificate-image {
     display: block;
     width: 100%;
-    height: 130px;
+    height: 118px;
     object-fit: contain;
     border-radius: 8px;
     transition: transform 0.3s ease;
@@ -1461,31 +1468,36 @@ button {
 /* CARD CONTENT */
 
 .nptel-card-content {
-    padding: 24px;
+    padding: 12px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .nptel-card-content h4 {
-    font-size: 18px;
+    font-size: 14px;
     color: var(--forest);
-    line-height: 1.45;
-    margin: 12px 0;
+    line-height: 1.3;
+    margin: 6px 0 2px;
+    min-height: 36px;
 }
 
 .nptel-card-content > p {
-    font-size: 13px;
+    font-size: 11px;
+    line-height: 1.2;
     color: var(--muted);
-    margin-top: 6px;
+    margin: 2px 0 0;
 }
 
 /* SCORE */
 
 .certificate-score {
     font-family: 'Manrope', sans-serif;
-    font-size: 34px;
+    font-size: 24px;
     font-weight: 800;
-    line-height: 1.2;
+    line-height: 1.1;
     color: var(--green);
-    margin-top: 12px;
+    margin: 3px 0;
 }
 
 /* BADGES */
@@ -1493,12 +1505,12 @@ button {
 .certificate-badge {
     display: inline-flex;
     align-items: center;
-    padding: 6px 11px;
+    padding: 3px 7px;
     border-radius: 50px;
-    font-size: 10px;
+    font-size: 8px;
     font-weight: 800;
     letter-spacing: 1px;
-    margin: 3px 4px 3px 0;
+    margin: 0 3px 0 0;
 }
 
 .elite-badge {
@@ -1511,21 +1523,10 @@ button {
     background: #f8e5bd;
 }
 
-/* EXAM DETAILS */
+/* CREDENTIALS SECTION */
 
-.certificate-details {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    padding: 13px 0;
-    margin-top: 14px;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-}
-
-.certificate-details span {
-    font-size: 12px;
-    color: #667469;
+#credentials {
+    scroll-margin-top: 100px;
 }
 
 /* =========================================
@@ -1551,75 +1552,12 @@ button {
         font-size: 25px;
     }
 
-    .nptel-card-content {
-        padding: 21px;
+    .certificate-image-link {
+        height: 145px;
     }
 
-    .certificate-score {
-        font-size: 30px;
+    .certificate-image {
+        height: 133px;
     }
 
-}
-
-/* COMPACT NPTEL CERTIFICATE DETAILS */
-
-.nptel-card-content {
-    padding: 16px 18px;
-}
-
-.nptel-card-content h4 {
-    font-size: 16px;
-    line-height: 1.4;
-    margin: 8px 0 4px;
-}
-
-.nptel-card-content .certificate-score {
-    font-size: 28px;
-    margin-top: 5px;
-}
-
-.nptel-card-content > p {
-    font-size: 12px;
-    margin: 3px 0 0;
-}
-
-.nptel-card-content .certificate-badge {
-    padding: 4px 9px;
-    font-size: 9px;
-    margin: 2px 3px 2px 0;
-}
-
-/* ULTRA-COMPACT NPTEL CARD CONTENT */
-
-.nptel-card-content {
-    padding: 12px 15px !important;
-}
-
-.nptel-card-content h4 {
-    font-size: 14px !important;
-    line-height: 1.3 !important;
-    margin: 6px 0 2px !important;
-}
-
-.nptel-card-content .certificate-score {
-    font-size: 24px !important;
-    line-height: 1.1 !important;
-    margin: 3px 0 !important;
-}
-
-.nptel-card-content > p {
-    font-size: 11px !important;
-    line-height: 1.2 !important;
-    margin: 2px 0 0 !important;
-}
-
-.nptel-card-content .certificate-badge {
-    padding: 3px 7px !important;
-    font-size: 8px !important;
-    margin: 0 3px 0 0 !important;
-}
-/* FIX CREDENTIALS SECTION HEADING VISIBILITY */
-
-#credentials {
-    scroll-margin-top: 100px;
 }
