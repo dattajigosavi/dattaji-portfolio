@@ -217,32 +217,34 @@ const academicData = {
       },
 
 
-    conferences: {
-        title: "Conferences",
-        icon: "🏛️",
-        description: "Conference participation, presentations and academic events.",
-        cards: [
+   
+      conferences: {
+          title: "Conferences",
+          icon: "🏛️",
+          description: "Research presentations, conference participation and academic engagement.",
+          cards: [
+      
+              {
+                  category: "Research Paper Presentation · October 2026",
+                  title: "Hierarchical Federated Learning with Edge AI and IoT for Smart Agriculture",
+                  subtitle: "1st International Conference on Intelligent Networking, Computing, and Data Science (ICINCDS 2026)",
+                  description:
+                      "Presented research exploring challenges, a conceptual framework and research directions for hierarchical federated learning integrated with Edge AI and IoT in smart agriculture.",
+                  extra: "30–31 October 2026 · Rademics Research Institute"
+              },
+      
+              {
+                  category: "International Research Forum · October 2019",
+                  title: "43rd Meeting of Wireless World Research Forum (WWRF)",
+                  subtitle: "Research & Technical Participation",
+                  description:
+                      "Participation and co-author activity associated with the 43rd Meeting of the Wireless World Research Forum, engaging with research and developments in wireless communication technologies.",
+                  extra: "9–10 October 2019"
+              }
+      
+          ]
+      },
 
-            {
-                category: "October 2026",
-                title: "Hierarchical Federated Learning with Edge AI and IoT for Smart Agriculture",
-                subtitle: "1st International Conference on Intelligent Networking, Computing, and Data Science",
-                description:
-                    "Presented research on challenges, a conceptual framework and research directions for hierarchical federated learning in smart agriculture.",
-                extra: "30–31 October 2026 · Rademics Research Institute"
-            },
-
-            {
-                category: "October 2019",
-                title: "43rd Meeting of Wireless World Research Forum",
-                subtitle: "Research & Technical Participation",
-                description:
-                    "Participation and co-author activity at the 43rd Meeting of Wireless World Research Forum.",
-                extra: "9–10 October 2019"
-            }
-
-        ]
-    },
 
 
     projects: {
