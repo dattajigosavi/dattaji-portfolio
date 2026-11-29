@@ -292,48 +292,51 @@ const academicData = {
        ]
    },
 
-    achievements: {
-        title: "Achievements",
-        icon: "🏆",
-        description: "Achievements, academic activities and professional contributions.",
-        cards: [
-
-            {
-                category: "Competition",
-                title: "Runner-up — Innovation for Environment",
-                subtitle: "Department Mini Project Competition",
-                description:
-                    "Runner-up recognition for an environmental innovation project."
-            },
-
-            {
-                category: "Professional Service",
-                title: "Research Paper Reviewer",
-                subtitle: "IEEE ICBDS 2025",
-                description:
-                    "Contribution as a research paper reviewer.",
-                extra: "Certificate of Appreciation · 30 October – 1 November 2025"
-            },
-
-            {
-                category: "Leadership",
-                title: "Joint Secretary — IETE-ETSA College Council",
-                subtitle: "June 2018 – March 2019",
-                description:
-                    "Student council involvement and organizational responsibilities."
-            },
-
-            {
-                category: "Leadership",
-                title: "Member — ETSA College Council",
-                subtitle: "June 2019 – March 2020",
-                description:
-                    "Participation in college council activities."
-            }
-
-        ]
-    }
-
+       achievements: {
+       title: "Achievements",
+       icon: "🏆",
+       description: "Recognition, leadership, innovation and contributions to academic and professional activities.",
+       cards: [
+   
+           {
+               category: "Innovation · Recognition",
+               title: "Runner-up — Innovation for Environment",
+               subtitle: "Department Mini Project Competition",
+               description:
+                   "Recognized as runner-up for an innovative environmental-focused project, demonstrating creativity, problem-solving and an interest in sustainable engineering solutions.",
+               extra: "Competition Recognition"
+           },
+   
+           {
+               category: "Academic Service · Peer Review",
+               title: "Research Paper Reviewer",
+               subtitle: "IEEE ICBDS 2025",
+               description:
+                   "Contributed to the academic peer-review process through research paper reviewing, supporting the evaluation of research quality and scholarly contributions.",
+               extra: "Certificate of Appreciation · 30 October – 1 November 2025"
+           },
+   
+           {
+               category: "Leadership · Student Organization",
+               title: "Joint Secretary — IETE-ETSA College Council",
+               subtitle: "June 2018 – March 2019",
+               description:
+                   "Served as Joint Secretary of the IETE-ETSA College Council, contributing to student organization activities, coordination and leadership responsibilities.",
+               extra: "Student Leadership"
+           },
+   
+           {
+               category: "Leadership · Student Organization",
+               title: "Member — ETSA College Council",
+               subtitle: "June 2019 – March 2020",
+               description:
+                   "Participated as a member of the ETSA College Council, contributing to student activities, departmental engagement and college-level initiatives.",
+               extra: "Student Council Participation"
+           }
+   
+       ]
+   },
+   
 };
 
 
