@@ -1425,8 +1425,6 @@ button {
     border-radius: 22px;
     overflow: hidden;
     box-shadow: var(--shadow-soft);
-    display: flex;
-    flex-direction: column;
     transition: transform 0.35s ease,
                 box-shadow 0.35s ease,
                 border-color 0.35s ease;
@@ -1441,21 +1439,17 @@ button {
 /* CERTIFICATE IMAGE */
 
 .certificate-image-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
     overflow: hidden;
     background: #f0f2eb;
     position: relative;
     padding: 6px;
-    height: 130px;
-    flex-shrink: 0;
 }
 
 .certificate-image {
     display: block;
     width: 100%;
-    height: 118px;
+    height: 130px;
     object-fit: contain;
     border-radius: 8px;
     transition: transform 0.3s ease;
@@ -1468,36 +1462,32 @@ button {
 /* CARD CONTENT */
 
 .nptel-card-content {
-    padding: 12px 15px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
+    padding: 14px 15px;
 }
 
 .nptel-card-content h4 {
     font-size: 14px;
     color: var(--forest);
-    line-height: 1.3;
-    margin: 6px 0 2px;
-    min-height: 36px;
+    line-height: 1.35;
+    margin: 8px 0 4px;
 }
 
 .nptel-card-content > p {
     font-size: 11px;
-    line-height: 1.2;
+    line-height: 1.3;
     color: var(--muted);
-    margin: 2px 0 0;
+    margin: 3px 0 0;
 }
 
 /* SCORE */
 
 .certificate-score {
     font-family: 'Manrope', sans-serif;
-    font-size: 24px;
+    font-size: 25px;
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.15;
     color: var(--green);
-    margin: 3px 0;
+    margin-top: 4px;
 }
 
 /* BADGES */
@@ -1505,12 +1495,13 @@ button {
 .certificate-badge {
     display: inline-flex;
     align-items: center;
-    padding: 3px 7px;
+    width: fit-content;
+    padding: 4px 8px;
     border-radius: 50px;
-    font-size: 8px;
+    font-size: 9px;
     font-weight: 800;
-    letter-spacing: 1px;
-    margin: 0 3px 0 0;
+    letter-spacing: 0.6px;
+    margin: 2px 4px 2px 0;
 }
 
 .elite-badge {
@@ -1552,12 +1543,12 @@ button {
         font-size: 25px;
     }
 
-    .certificate-image-link {
-        height: 145px;
+    .nptel-card-content {
+        padding: 14px;
     }
 
-    .certificate-image {
-        height: 133px;
+    .certificate-score {
+        font-size: 24px;
     }
 
 }
