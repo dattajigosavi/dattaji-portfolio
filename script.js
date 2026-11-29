@@ -247,47 +247,50 @@ const academicData = {
 
 
 
-    projects: {
-        title: "Projects",
-        icon: "⚙️",
-        description: "Engineering projects and practical technology work.",
-        cards: [
-
-            {
-                category: "Electronics",
-                title: "Driver Drowsiness Detection",
-                subtitle: "Safety Technology",
-                description:
-                    "An engineering project exploring driver monitoring and drowsiness detection to support road safety."
-            },
-
-            {
-                category: "Education",
-                title: "Trainer Kit for Linear Integrated Circuits Experiments",
-                subtitle: "Electronics Laboratory",
-                description:
-                    "A trainer kit designed to support hands-on learning and experimentation with linear integrated circuits."
-            },
-
-            {
-                category: "Innovation",
-                title: "Eco-Friendly Smart Shoe",
-                subtitle: "Smart Wearable Concept",
-                description:
-                    "An engineering concept combining footwear and technology with an eco-friendly approach."
-            },
-
-            {
-                category: "Electronics",
-                title: "Diwali Decoration Lamp Using LEDs to Create a Pattern",
-                subtitle: "LED-Based Design",
-                description:
-                    "An LED-based decorative lighting project designed to create visual patterns."
-            }
-
-        ]
-    },
-
+       projects: {
+       title: "Projects",
+       icon: "⚙️",
+       description: "Engineering projects, innovative concepts and practical technology development.",
+       cards: [
+   
+           {
+               category: "Road Safety · Electronics",
+               title: "Driver Drowsiness Detection",
+               subtitle: "Intelligent Driver Safety System",
+               description:
+                   "An engineering project focused on driver drowsiness detection, exploring technology-based approaches to identify signs of fatigue and improve road safety.",
+               extra: "Road Safety Innovation"
+           },
+   
+           {
+               category: "Engineering Education · Hardware",
+               title: "Trainer Kit for Linear Integrated Circuits Experiments",
+               subtitle: "Electronics Laboratory Learning Platform",
+               description:
+                   "A laboratory trainer kit developed to support practical learning of linear integrated circuits through hands-on experimentation, circuit testing and electronics laboratory activities.",
+               extra: "Educational Hardware Development"
+           },
+   
+           {
+               category: "Innovation · Sustainable Technology",
+               title: "Eco-Friendly Smart Shoe",
+               subtitle: "Sustainable Wearable Concept",
+               description:
+                   "An innovative footwear concept exploring the integration of technology, wearable applications and eco-friendly design principles.",
+               extra: "Sustainable Engineering Concept"
+           },
+   
+           {
+               category: "Electronics · Creative Design",
+               title: "Diwali Decoration Lamp Using LEDs to Create a Pattern",
+               subtitle: "Pattern-Based LED Lighting",
+               description:
+                   "A decorative electronics project using LEDs to create attractive lighting patterns, combining basic electronic concepts with creative lighting design for festive decoration.",
+               extra: "LED Pattern Design"
+           }
+   
+       ]
+   },
 
     achievements: {
         title: "Achievements",
