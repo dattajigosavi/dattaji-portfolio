@@ -575,6 +575,7 @@
         
                     
                     
+                   
                     <!-- FACULTY DEVELOPMENT PROGRAMS -->
                     <article class="feature-card fdp-card">
                     
@@ -598,26 +599,61 @@
                         </div>
                     
                         <button class="fdp-view-button" type="button"
-                                onclick="document.getElementById('fdp-expanded').hidden = !document.getElementById('fdp-expanded').hidden">
+                            onclick="const panel=this.nextElementSibling; panel.hidden=!panel.hidden; this.innerText=panel.hidden?'Explore 15 FDP Programs +':'Hide FDP Programs −'">
                             Explore 15 FDP Programs +
                         </button>
                     
-                    </article>
+                        <!-- EXPANSION INSIDE FDP CARD -->
+                        <div class="fdp-expanded-content" hidden>
                     
-                    <!-- FDP DETAILS - SEPARATE FROM THE CARD -->
-                    <div id="fdp-expanded" hidden>
+                            <h4>AI, Research & Emerging Computing</h4>
                     
-                        <div class="fdp-expanded-content">
+                            <ul>
+                                <li><strong>Next Horizons in Computing and Artificial Intelligence</strong><span>30 June – 5 July 2025</span></li>
+                                <li><strong>Strategies for Research and Development using AI</strong><span>22–27 September 2025 · BSIET</span></li>
+                                <li><strong>Research and Scopus Indexed Paper Publication</strong><span>23 February – 1 March 2026</span></li>
+                                <li><strong>Outcome Based Education and Application of Generative AI in Teaching and Research</strong><span>19–28 September 2024</span></li>
+                            </ul>
                     
-                            <h3>Faculty Development Programs & Training</h3>
+                            <h4>IoT, Cloud & Cybersecurity</h4>
                     
-                            <p>Professional learning and academic development across five domains.</p>
+                            <ul>
+                                <li><strong>Introduction to IoT and Machine Learning: Essential Skills for Smart Cities and Mobility</strong><span>16–21 December 2024</span></li>
+                                <li><strong>Secure IoT Application Development and Cloud Integration using Git and AWS IoT Core</strong><span>2–7 February 2026</span></li>
+                                <li><strong>AI-Driven Cyber Security and Blockchain Technologies: Building Secure Intelligent Digital Ecosystems</strong><span>5–10 October 2026</span></li>
+                                <li><strong>Blockchain & Its Application</strong><span>13–18 October 2025 · BSIET</span></li>
+                            </ul>
                     
-                            <!-- We will insert all 15 programs here in the next step -->
+                            <h4>Embedded & Engineering Technologies</h4>
+                    
+                            <ul>
+                                <li><strong>Emerging Trends in Embedded System Design</strong><span>24–28 June 2026</span></li>
+                                <li><strong>Digital Engineering of Electrical Machines and Electromagnetic Devices Using ANSYS</strong><span>6–10 July 2026</span></li>
+                                <li><strong>Software for Solar Simulation</strong><span>25–29 November 2024 · FDP Coordinator · BSIET</span></li>
+                            </ul>
+                    
+                            <h4>Sustainability & Green Technology</h4>
+                    
+                            <ul>
+                                <li><strong>Green Technology for Engineering Faculty</strong><span>15–20 September 2025</span></li>
+                                <li><strong>E-mobility & Sustainable Development</strong><span>15–19 December 2025</span></li>
+                            </ul>
+                    
+                            <h4>Teaching & Academic Development</h4>
+                    
+                            <ul>
+                                <li><strong>Outcome-Based Education (OBE) for NBA Accreditation</strong><span>12–13 December 2025</span></li>
+                                <li><strong>Mastering Life Management</strong><span>19–23 September 2024 · BSIET</span></li>
+                            </ul>
                     
                         </div>
                     
-                    </div>
+                        <span class="card-meta">
+                            Faculty Development · Workshops · Lifelong Learning
+                        </span>
+                    
+                    </article>
+
 
         
         
