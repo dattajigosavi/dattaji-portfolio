@@ -1,0 +1,513 @@
+
+/* =========================================
+   DATTAJI GOSAVI — PORTFOLIO INTERACTIONS
+========================================= */
+
+
+/* -----------------------------------------
+   1. MOBILE NAVIGATION
+----------------------------------------- */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+
+        const isOpen = navLinks.classList.contains("show");
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Close menu when a navigation link is clicked
+
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("show");
+            menuToggle.textContent = "☰";
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+}
+
+
+/* -----------------------------------------
+   2. FOOTER YEAR
+----------------------------------------- */
+
+const currentYear = document.getElementById("currentYear");
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
+
+
+/* -----------------------------------------
+   3. ACADEMIC TAB CONTENT
+----------------------------------------- */
+
+const academicData = {
+
+    education: {
+        title: "Education",
+        icon: "🎓",
+        description: "My educational background and academic journey.",
+        cards: [
+
+            {
+                category: "Postgraduate",
+                title: "M.Tech — Artificial Intelligence & Data Science",
+                subtitle: "Currently Pursuing",
+                description:
+                    "Postgraduate studies focused on Artificial Intelligence, Data Science and emerging intelligent technologies."
+            },
+
+            {
+                category: "Undergraduate",
+                title: "Bachelor of Engineering",
+                subtitle: "Electronics & Telecommunication Engineering",
+                description:
+                    "Fr. Conceicao Rodrigues Institute of Technology, University of Mumbai.",
+                extra: "June 2021 · CGPI 9.14 · 82.24%"
+            },
+
+            {
+                category: "Higher Secondary",
+                title: "HSC",
+                subtitle: "85.6%",
+                description:
+                    "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur."
+            },
+
+            {
+                category: "Secondary",
+                title: "SSC",
+                subtitle: "CGPA 9.6",
+                description:
+                    "CBSE."
+            }
+
+        ]
+    },
+
+
+    research: {
+        title: "Research",
+        icon: "🔬",
+        description: "Research interests, current work and areas I continue to explore.",
+        cards: [
+
+            {
+                category: "Ongoing Research",
+                title: "Federated Learning Based Smart Agriculture using Edge AI and IoT",
+                subtitle: "M.Tech Research",
+                description:
+                    "Exploring a smart agriculture framework integrating Federated Learning, Edge AI and Internet of Things technologies, with an emphasis on energy efficiency, distributed intelligence and privacy-aware learning.",
+                extra: "Status: Ongoing"
+            },
+
+            {
+                category: "Research Interest",
+                title: "Artificial Intelligence & Machine Learning",
+                subtitle: "Intelligent Systems",
+                description:
+                    "Exploring machine learning, intelligent decision-making, AI-enabled applications and emerging computational techniques."
+            },
+
+            {
+                category: "Research Interest",
+                title: "IoT & Edge Computing",
+                subtitle: "Connected Intelligent Devices",
+                description:
+                    "Interest in IoT systems, edge intelligence, embedded technologies, distributed processing and connected applications."
+            },
+
+            {
+                category: "Research Interest",
+                title: "Smart Agriculture & Sustainable Technology",
+                subtitle: "Technology for Real-World Applications",
+                description:
+                    "Exploring technology-driven approaches to agriculture, energy efficiency, monitoring and sustainability."
+            }
+
+        ]
+    },
+
+
+    publications: {
+        title: "Publications",
+        icon: "📄",
+        description: "Research papers, technical articles and published work.",
+        cards: [
+
+            {
+                category: "April 2025",
+                title: "Solar Power Inverter",
+                subtitle: "IJARSCT",
+                description:
+                    "International Journal of Advanced Research and Science, Communication and Technology.",
+                extra: "Vol. 5, Issue 1 · DOI: 10.48175/IJARSCT-24805"
+            },
+
+            {
+                category: "April 2025",
+                title: "Energy Generation Using Conveyor Belt",
+                subtitle: "IJARSCT",
+                description:
+                    "Research on energy generation using a conveyor belt mechanism.",
+                extra: "Vol. 5, Issue 3 · DOI: 10.48175/IJARSCT-25066"
+            },
+
+            {
+                category: "April 2025",
+                title: "Plastic Waste Management",
+                subtitle: "IJARSCT",
+                description:
+                    "Technical work related to plastic waste management.",
+                extra: "Vol. 5, Issue 4 · DOI: 10.48175/IJARSCT-25117"
+            },
+
+            {
+                category: "April 2025",
+                title: "Solar Operated Agriculture Spray Pump",
+                subtitle: "IJSDR",
+                description:
+                    "A solar-operated agricultural spray pump concept and implementation.",
+                extra: "Vol. 10, Issue 4 · Paper ID: IJSDR2504038"
+            },
+
+            {
+                category: "March 2026",
+                title: "Smart Helmet System for Road Safety",
+                subtitle: "IJVRA",
+                description:
+                    "Technical work focused on smart helmet technology and road safety.",
+                extra: "Paper ID: IJVRA2603890"
+            },
+
+            {
+                category: "2026",
+                title: "A Case Study on Piezoelectric Road in Kolhapur City",
+                subtitle: "IJSREM · AITCON 2K26",
+                description:
+                    "Case study exploring piezoelectric road technology and its potential application in Kolhapur City.",
+                extra: "DOI: 10.55041/ijsrem.AITCON041"
+            }
+
+        ]
+    },
+
+
+    conferences: {
+        title: "Conferences",
+        icon: "🏛️",
+        description: "Conference participation, presentations and academic events.",
+        cards: [
+
+            {
+                category: "October 2026",
+                title: "Hierarchical Federated Learning with Edge AI and IoT for Smart Agriculture",
+                subtitle: "1st International Conference on Intelligent Networking, Computing, and Data Science",
+                description:
+                    "Presented research on challenges, a conceptual framework and research directions for hierarchical federated learning in smart agriculture.",
+                extra: "30–31 October 2026 · Rademics Research Institute"
+            },
+
+            {
+                category: "October 2019",
+                title: "43rd Meeting of Wireless World Research Forum",
+                subtitle: "Research & Technical Participation",
+                description:
+                    "Participation and co-author activity at the 43rd Meeting of Wireless World Research Forum.",
+                extra: "9–10 October 2019"
+            }
+
+        ]
+    },
+
+
+    projects: {
+        title: "Projects",
+        icon: "⚙️",
+        description: "Engineering projects and practical technology work.",
+        cards: [
+
+            {
+                category: "Electronics",
+                title: "Driver Drowsiness Detection",
+                subtitle: "Safety Technology",
+                description:
+                    "An engineering project exploring driver monitoring and drowsiness detection to support road safety."
+            },
+
+            {
+                category: "Education",
+                title: "Trainer Kit for Linear Integrated Circuits Experiments",
+                subtitle: "Electronics Laboratory",
+                description:
+                    "A trainer kit designed to support hands-on learning and experimentation with linear integrated circuits."
+            },
+
+            {
+                category: "Innovation",
+                title: "Eco-Friendly Smart Shoe",
+                subtitle: "Smart Wearable Concept",
+                description:
+                    "An engineering concept combining footwear and technology with an eco-friendly approach."
+            },
+
+            {
+                category: "Electronics",
+                title: "Diwali Decoration Lamp Using LEDs to Create a Pattern",
+                subtitle: "LED-Based Design",
+                description:
+                    "An LED-based decorative lighting project designed to create visual patterns."
+            }
+
+        ]
+    },
+
+
+    achievements: {
+        title: "Achievements",
+        icon: "🏆",
+        description: "Achievements, academic activities and professional contributions.",
+        cards: [
+
+            {
+                category: "Competition",
+                title: "Runner-up — Innovation for Environment",
+                subtitle: "Department Mini Project Competition",
+                description:
+                    "Runner-up recognition for an environmental innovation project."
+            },
+
+            {
+                category: "Professional Service",
+                title: "Research Paper Reviewer",
+                subtitle: "IEEE ICBDS 2025",
+                description:
+                    "Contribution as a research paper reviewer.",
+                extra: "Certificate of Appreciation · 30 October – 1 November 2025"
+            },
+
+            {
+                category: "Leadership",
+                title: "Joint Secretary — IETE-ETSA College Council",
+                subtitle: "June 2018 – March 2019",
+                description:
+                    "Student council involvement and organizational responsibilities."
+            },
+
+            {
+                category: "Leadership",
+                title: "Member — ETSA College Council",
+                subtitle: "June 2019 – March 2020",
+                description:
+                    "Participation in college council activities."
+            }
+
+        ]
+    }
+
+};
+
+
+/* -----------------------------------------
+   4. RENDER ACADEMIC CARDS
+----------------------------------------- */
+
+const academicContent = document.getElementById("academicContent");
+const academicTabs = document.querySelectorAll(".academic-tab");
+
+
+function renderAcademic(category) {
+
+    if (!academicContent) return;
+
+    const section = academicData[category];
+
+    if (!section) return;
+
+    let cardsHTML = section.cards.map(card => {
+
+        return `
+            <article class="academic-card">
+
+                <div class="academic-card-top">
+                    <span class="academic-card-category">
+                        ${card.category || ""}
+                    </span>
+                    <span class="academic-card-icon">
+                        ${section.icon}
+                    </span>
+                </div>
+
+                <h3>${card.title}</h3>
+
+                <h4>${card.subtitle || ""}</h4>
+
+                <p>${card.description || ""}</p>
+
+                ${
+                    card.extra
+                    ? `<div class="academic-card-extra">${card.extra}</div>`
+                    : ""
+                }
+
+            </article>
+        `;
+
+    }).join("");
+
+
+    academicContent.innerHTML = `
+
+        <div class="academic-section-intro">
+
+            <h2>${section.title}</h2>
+
+            <p>${section.description}</p>
+
+        </div>
+
+        <div class="academic-card-grid">
+
+            ${cardsHTML}
+
+        </div>
+
+    `;
+
+}
+
+
+academicTabs.forEach(tab => {
+
+    tab.addEventListener("click", () => {
+
+        academicTabs.forEach(item => {
+            item.classList.remove("active");
+        });
+
+        tab.classList.add("active");
+
+        const category = tab.dataset.category;
+
+        renderAcademic(category);
+
+    });
+
+});
+
+
+/* Initial academic tab */
+
+renderAcademic("education");
+
+
+/* -----------------------------------------
+   5. SCROLL REVEAL ANIMATION
+----------------------------------------- */
+
+const revealElements = document.querySelectorAll(
+    ".section-heading, .about-grid, .feature-card, .beyond-card, .contact-box"
+);
+
+revealElements.forEach(element => {
+    element.classList.add("reveal");
+});
+
+
+const revealObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            revealObserver.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+/* -----------------------------------------
+   6. BUTTON & LINK FEEDBACK
+----------------------------------------- */
+
+document.querySelectorAll(".btn").forEach(button => {
+
+    button.addEventListener("mouseenter", () => {
+        button.style.transition = "all 0.3s ease";
+    });
+
+});
+
+
+/* -----------------------------------------
+   7. HERO VISUAL INTERACTION
+----------------------------------------- */
+
+const heroVisual = document.querySelector(".hero-visual");
+
+if (heroVisual && window.matchMedia("(hover: hover)").matches) {
+
+    heroVisual.addEventListener("mousemove", (event) => {
+
+        const rect = heroVisual.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const orbitOne = heroVisual.querySelector(".orbit-one");
+        const orbitTwo = heroVisual.querySelector(".orbit-two");
+
+        if (orbitOne) {
+            orbitOne.style.transform =
+                `rotate(${x * 25}deg) translate(${(x - 0.5) * 8}px, ${(y - 0.5) * 8}px)`;
+        }
+
+        if (orbitTwo) {
+            orbitTwo.style.transform =
+                `rotate(${y * 25}deg) translate(${(0.5 - x) * 8}px, ${(0.5 - y) * 8}px)`;
+        }
+
+    });
+
+    heroVisual.addEventListener("mouseleave", () => {
+
+        const orbitOne = heroVisual.querySelector(".orbit-one");
+        const orbitTwo = heroVisual.querySelector(".orbit-two");
+
+        if (orbitOne) orbitOne.style.transform = "";
+        if (orbitTwo) orbitTwo.style.transform = "";
+
+    });
+
+}
+
+
+/* -----------------------------------------
+   8. CONSOLE MESSAGE
+----------------------------------------- */
+
+console.log(
+    "%c Welcome to Dattaji Gosavi's Portfolio 🌿 ",
+    "background: #174d3b; color: white; padding: 10px; border-radius: 5px;"
+);
