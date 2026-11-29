@@ -1560,3 +1560,31 @@ button {
     }
 
 }
+
+/* COMPACT NPTEL CERTIFICATE DETAILS */
+
+.nptel-card-content {
+    padding: 16px 18px;
+}
+
+.nptel-card-content h4 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 8px 0 4px;
+}
+
+.nptel-card-content .certificate-score {
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.nptel-card-content > p {
+    font-size: 12px;
+    margin: 3px 0 0;
+}
+
+.nptel-card-content .certificate-badge {
+    padding: 4px 9px;
+    font-size: 9px;
+    margin: 2px 3px 2px 0;
+}
