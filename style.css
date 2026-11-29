@@ -1381,3 +1381,182 @@ button {
         left: -8%;
     }
 }
+
+
+/* =========================================
+   NPTEL CERTIFICATE GALLERY
+========================================= */
+
+.nptel-section {
+    margin-bottom: 65px;
+}
+
+.nptel-heading {
+    margin-bottom: 30px;
+}
+
+.nptel-heading h3 {
+    font-size: 30px;
+    color: var(--forest);
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.nptel-heading p {
+    color: var(--muted);
+    max-width: 720px;
+    font-size: 15px;
+}
+
+/* CERTIFICATE GRID */
+
+.nptel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* CERTIFICATE CARD */
+
+.nptel-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.nptel-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(71, 124, 84, 0.3);
+}
+
+/* CERTIFICATE IMAGE */
+
+.certificate-image-link {
+    display: block;
+    overflow: hidden;
+    background: #f0f2eb;
+    position: relative;
+    padding: 12px;
+}
+
+.certificate-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.414 / 1;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.45s ease;
+}
+
+.nptel-card:hover .certificate-image {
+    transform: scale(1.035);
+}
+
+/* CARD CONTENT */
+
+.nptel-card-content {
+    padding: 24px;
+}
+
+.nptel-card-content h4 {
+    font-size: 18px;
+    color: var(--forest);
+    line-height: 1.45;
+    margin: 12px 0;
+}
+
+.nptel-card-content > p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+/* SCORE */
+
+.certificate-score {
+    font-family: 'Manrope', sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--green);
+    margin-top: 12px;
+}
+
+/* BADGES */
+
+.certificate-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 3px 4px 3px 0;
+}
+
+.elite-badge {
+    color: var(--forest);
+    background: var(--sage);
+}
+
+.topper-badge {
+    color: #86551e;
+    background: #f8e5bd;
+}
+
+/* EXAM DETAILS */
+
+.certificate-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 13px 0;
+    margin-top: 14px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.certificate-details span {
+    font-size: 12px;
+    color: #667469;
+}
+
+/* =========================================
+   NPTEL RESPONSIVE
+========================================= */
+
+@media (max-width: 950px) {
+
+    .nptel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .nptel-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .nptel-heading h3 {
+        font-size: 25px;
+    }
+
+    .nptel-card-content {
+        padding: 21px;
+    }
+
+    .certificate-score {
+        font-size: 30px;
+    }
+
+}
