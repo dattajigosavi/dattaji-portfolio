@@ -82,7 +82,7 @@ const academicData = {
                   title: "Higher Secondary Education",
                   subtitle: "85.6%",
                   description:
-                      "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur.",
+                      "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur (CBSE)",
                   extra: "HSC"
               },
       
@@ -92,7 +92,7 @@ const academicData = {
                   subtitle: "CGPA 9.6",
                   description:
                       "Completed secondary school education under the CBSE curriculum.",
-                  extra: "CBSE"
+                  extra: "Late Mrs. Housabai Jaypal Magdum Public High School, Kolhapur (CBSE)"
               }
       
           ]
@@ -152,68 +152,69 @@ const academicData = {
 
 
 
-    publications: {
-        title: "Publications",
-        icon: "📄",
-        description: "Research papers, technical articles and published work.",
-        cards: [
-
-            {
-                category: "April 2025",
-                title: "Solar Power Inverter",
-                subtitle: "IJARSCT",
-                description:
-                    "International Journal of Advanced Research and Science, Communication and Technology.",
-                extra: "Vol. 5, Issue 1 · DOI: 10.48175/IJARSCT-24805"
-            },
-
-            {
-                category: "April 2025",
-                title: "Energy Generation Using Conveyor Belt",
-                subtitle: "IJARSCT",
-                description:
-                    "Research on energy generation using a conveyor belt mechanism.",
-                extra: "Vol. 5, Issue 3 · DOI: 10.48175/IJARSCT-25066"
-            },
-
-            {
-                category: "April 2025",
-                title: "Plastic Waste Management",
-                subtitle: "IJARSCT",
-                description:
-                    "Technical work related to plastic waste management.",
-                extra: "Vol. 5, Issue 4 · DOI: 10.48175/IJARSCT-25117"
-            },
-
-            {
-                category: "April 2025",
-                title: "Solar Operated Agriculture Spray Pump",
-                subtitle: "IJSDR",
-                description:
-                    "A solar-operated agricultural spray pump concept and implementation.",
-                extra: "Vol. 10, Issue 4 · Paper ID: IJSDR2504038"
-            },
-
-            {
-                category: "March 2026",
-                title: "Smart Helmet System for Road Safety",
-                subtitle: "IJVRA",
-                description:
-                    "Technical work focused on smart helmet technology and road safety.",
-                extra: "Paper ID: IJVRA2603890"
-            },
-
-            {
-                category: "2026",
-                title: "A Case Study on Piezoelectric Road in Kolhapur City",
-                subtitle: "IJSREM · AITCON 2K26",
-                description:
-                    "Case study exploring piezoelectric road technology and its potential application in Kolhapur City.",
-                extra: "DOI: 10.55041/ijsrem.AITCON041"
-            }
-
-        ]
-    },
+          
+      publications: {
+          title: "Publications",
+          icon: "📄",
+          description: "Published research, engineering applications and technical contributions.",
+          cards: [
+      
+              {
+                  category: "Journal Publication · April 2025",
+                  title: "Solar Power Inverter",
+                  subtitle: "IJARSCT",
+                  description:
+                      "Research on solar power inverter technology and its role in solar energy conversion and electrical applications.",
+                  extra: "Vol. 5, Issue 1 · DOI: 10.48175/IJARSCT-24805"
+              },
+      
+              {
+                  category: "Journal Publication · April 2025",
+                  title: "Energy Generation Using Conveyor Belt",
+                  subtitle: "IJARSCT",
+                  description:
+                      "Engineering study exploring energy generation through a conveyor belt mechanism and its potential energy-harvesting application.",
+                  extra: "Vol. 5, Issue 3 · DOI: 10.48175/IJARSCT-25066"
+              },
+      
+              {
+                  category: "Journal Publication · April 2025",
+                  title: "Plastic Waste Management",
+                  subtitle: "IJARSCT",
+                  description:
+                      "Technical contribution focused on plastic waste management and approaches towards addressing environmental waste challenges.",
+                  extra: "Vol. 5, Issue 4 · DOI: 10.48175/IJARSCT-25117"
+              },
+      
+              {
+                  category: "Journal Publication · April 2025",
+                  title: "Solar Operated Agriculture Spray Pump",
+                  subtitle: "IJSDR",
+                  description:
+                      "An engineering project focused on a solar-operated agricultural spray pump, combining solar energy with agricultural spraying applications.",
+                  extra: "Vol. 10, Issue 4 · Paper ID: IJSDR2504038"
+              },
+      
+              {
+                  category: "Journal Publication · March 2026",
+                  title: "Smart Helmet System for Road Safety",
+                  subtitle: "IJVRA",
+                  description:
+                      "Technical work addressing smart helmet technology and intelligent safety approaches for road users.",
+                  extra: "Paper ID: IJVRA2603890"
+              },
+      
+              {
+                  category: "Conference / Publication · 2026",
+                  title: "A Case Study on Piezoelectric Road in Kolhapur City",
+                  subtitle: "IJSREM · AITCON 2K26",
+                  description:
+                      "A case study exploring piezoelectric road technology and its potential for energy generation and application in the urban context of Kolhapur City.",
+                  extra: "DOI: 10.55041/ijsrem.AITCON041"
+              }
+      
+          ]
+      },
 
 
     conferences: {
