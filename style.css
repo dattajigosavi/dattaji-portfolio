@@ -1222,3 +1222,162 @@ button {
     }
 
 }
+
+
+/* ================================
+   PROFILE PHOTO HERO ENHANCEMENT
+================================ */
+
+.profile-photo-wrapper {
+    position: relative;
+    width: 310px;
+    height: 380px;
+    margin: 0 auto;
+    z-index: 2;
+    perspective: 1000px;
+    transition: transform 0.5s ease;
+}
+
+.profile-photo-wrapper:hover {
+    transform: translateY(-8px) rotateY(-3deg);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 160px 160px 35px 35px;
+    border: 6px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+        0 25px 60px rgba(23, 77, 59, 0.18),
+        0 0 0 12px rgba(220, 235, 213, 0.35);
+    position: relative;
+    z-index: 2;
+    transition: all 0.5s ease;
+}
+
+.profile-photo-wrapper:hover .profile-photo {
+    box-shadow:
+        0 35px 70px rgba(23, 77, 59, 0.25),
+        0 0 0 16px rgba(220, 235, 213, 0.45);
+}
+
+.profile-photo-ring {
+    position: absolute;
+    inset: -18px;
+    border: 1px solid rgba(71, 124, 84, 0.25);
+    border-radius: 180px 180px 45px 45px;
+    z-index: 1;
+    animation: photoRingPulse 5s ease-in-out infinite;
+}
+
+@keyframes photoRingPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.55;
+    }
+    50% {
+        transform: scale(1.025);
+        opacity: 1;
+    }
+}
+
+/* Photo information label */
+
+.photo-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    z-index: 5;
+    width: fit-content;
+    margin: 24px auto 0;
+    padding: 13px 20px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(71, 124, 84, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(23, 77, 59, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+.photo-label-icon {
+    font-size: 24px;
+    color: var(--green);
+}
+
+.photo-label strong {
+    display: block;
+    color: var(--forest);
+    font-size: 0.9rem;
+    margin-bottom: 3px;
+}
+
+.photo-label small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.72rem;
+}
+
+/* Floating cards positioning */
+
+.hero-visual {
+    position: relative;
+}
+
+.card-top {
+    top: 14%;
+    right: -3%;
+    z-index: 6;
+}
+
+.card-bottom {
+    bottom: 18%;
+    left: -5%;
+    z-index: 6;
+}
+
+/* Responsive profile photo */
+
+@media (max-width: 768px) {
+
+    .profile-photo-wrapper {
+        width: 250px;
+        height: 310px;
+    }
+
+    .photo-label {
+        margin-top: 20px;
+        padding: 11px 15px;
+    }
+
+    .card-top {
+        right: -2%;
+        top: 8%;
+    }
+
+    .card-bottom {
+        left: -2%;
+        bottom: 12%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .profile-photo-wrapper {
+        width: 220px;
+        height: 280px;
+    }
+
+    .floating-card {
+        transform: scale(0.85);
+    }
+
+    .card-top {
+        right: -8%;
+    }
+
+    .card-bottom {
+        left: -8%;
+    }
+}
