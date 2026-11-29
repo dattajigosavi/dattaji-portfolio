@@ -1618,3 +1618,8 @@ button {
     font-size: 8px !important;
     margin: 0 3px 0 0 !important;
 }
+/* FIX CREDENTIALS SECTION HEADING VISIBILITY */
+
+#credentials {
+    scroll-margin-top: 100px;
+}
