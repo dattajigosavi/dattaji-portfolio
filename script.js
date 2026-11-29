@@ -99,47 +99,57 @@ const academicData = {
       },
 
 
-    research: {
-        title: "Research",
-        icon: "🔬",
-        description: "Research interests, current work and areas I continue to explore.",
-        cards: [
+    
+      research: {
+          title: "Research",
+          icon: "🔬",
+          description: "Current research, technical focus and areas of academic exploration.",
+          cards: [
+      
+              {
+                  category: "M.Tech · Ongoing Research",
+                  title: "Federated Learning Based Smart Agriculture using Edge AI and IoT",
+                  subtitle: "Privacy-Aware · Distributed · Energy-Efficient Intelligence",
+                  description:
+                      "Researching a conceptual framework for intelligent smart agriculture integrating Federated Learning, Edge AI and IoT. The study focuses on distributed model learning, data privacy, reduced dependency on centralized processing and energy-aware intelligent agricultural systems.",
+                  extra: "Research Status: Ongoing"
+              },
+      
+              {
+                  category: "Research Domain",
+                  title: "Artificial Intelligence & Machine Learning",
+                  subtitle: "Intelligent Learning Systems",
+                  description:
+                      "Exploring machine learning approaches, intelligent decision-making, predictive models, data-driven systems and AI-enabled applications."
+              },
+      
+              {
+                  category: "Research Domain",
+                  title: "Federated Learning & Edge AI",
+                  subtitle: "Distributed and Edge Intelligence",
+                  description:
+                      "Interest in decentralized machine learning, privacy-aware model training, edge-based inference, distributed computing and intelligent processing closer to data sources."
+              },
+      
+              {
+                  category: "Research Domain",
+                  title: "Internet of Things & Embedded Systems",
+                  subtitle: "Connected Systems and Intelligent Devices",
+                  description:
+                      "Exploring IoT architectures, embedded technologies, sensor-based monitoring, connected devices, real-time data acquisition and intelligent automation."
+              },
+      
+              {
+                  category: "Research Domain",
+                  title: "Smart Agriculture & Sustainable Technology",
+                  subtitle: "Technology for Agriculture and Sustainability",
+                  description:
+                      "Investigating technology-driven agricultural applications, smart monitoring, resource optimization, energy efficiency and sustainable engineering solutions."
+              }
+      
+          ]
+      },
 
-            {
-                category: "Ongoing Research",
-                title: "Federated Learning Based Smart Agriculture using Edge AI and IoT",
-                subtitle: "M.Tech Research",
-                description:
-                    "Exploring a smart agriculture framework integrating Federated Learning, Edge AI and Internet of Things technologies, with an emphasis on energy efficiency, distributed intelligence and privacy-aware learning.",
-                extra: "Status: Ongoing"
-            },
-
-            {
-                category: "Research Interest",
-                title: "Artificial Intelligence & Machine Learning",
-                subtitle: "Intelligent Systems",
-                description:
-                    "Exploring machine learning, intelligent decision-making, AI-enabled applications and emerging computational techniques."
-            },
-
-            {
-                category: "Research Interest",
-                title: "IoT & Edge Computing",
-                subtitle: "Connected Intelligent Devices",
-                description:
-                    "Interest in IoT systems, edge intelligence, embedded technologies, distributed processing and connected applications."
-            },
-
-            {
-                category: "Research Interest",
-                title: "Smart Agriculture & Sustainable Technology",
-                subtitle: "Technology for Real-World Applications",
-                description:
-                    "Exploring technology-driven approaches to agriculture, energy efficiency, monitoring and sustainability."
-            }
-
-        ]
-    },
 
 
     publications: {
