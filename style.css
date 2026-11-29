@@ -1442,16 +1442,16 @@ button {
     overflow: hidden;
     background: #f0f2eb;
     position: relative;
-    padding: 8px;
+    padding: 6px;
 }
 
 .certificate-image {
     display: block;
     width: 100%;
-    height: 180px;
+    height: 130px;
     object-fit: contain;
-    border-radius: 10px;
-    transition: transform 0.35s ease;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
 }
 
 .nptel-card:hover .certificate-image {
