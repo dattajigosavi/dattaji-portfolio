@@ -1054,3 +1054,171 @@ button {
     }
 
 }
+
+
+/* =========================================
+   ACADEMIC CARDS — PORTFOLIO UPGRADE
+========================================= */
+
+.academic-section-intro {
+    margin-bottom: 28px;
+    animation: academicFade 0.4s ease;
+}
+
+.academic-section-intro h2 {
+    font-size: 27px;
+    color: var(--forest);
+    margin-bottom: 8px;
+}
+
+.academic-section-intro p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 650px;
+}
+
+.academic-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    animation: academicFade 0.45s ease;
+}
+
+.academic-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(23, 77, 59, 0.10);
+    border-radius: 22px;
+    box-shadow: 0 8px 28px rgba(23, 77, 59, 0.045);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.academic-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 0;
+    background: linear-gradient(
+        to bottom,
+        var(--green-bright),
+        var(--amber)
+    );
+    transition: height 0.35s ease;
+}
+
+.academic-card:hover::before {
+    height: 100%;
+}
+
+.academic-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(71, 124, 84, 0.24);
+    box-shadow: 0 18px 40px rgba(23, 77, 59, 0.10);
+}
+
+.academic-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.academic-card-category {
+    display: inline-flex;
+    padding: 7px 12px;
+    border-radius: 50px;
+    background: var(--sage-light);
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.academic-card-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #f7f5ed;
+    font-size: 18px;
+}
+
+.academic-card h3 {
+    font-size: 20px;
+    line-height: 1.45;
+    color: var(--forest);
+    margin-bottom: 10px;
+}
+
+.academic-card h4 {
+    font-size: 13px;
+    color: var(--terracotta);
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.academic-card p {
+    font-size: 13px;
+    color: #728075;
+    line-height: 1.85;
+}
+
+.academic-card-extra {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(23, 77, 59, 0.09);
+    font-size: 11px;
+    color: #778479;
+    line-height: 1.8;
+}
+
+@keyframes academicFade {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Academic card mobile layout */
+
+@media (max-width: 720px) {
+
+    .academic-card-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .academic-card {
+        padding: 24px;
+    }
+
+    .academic-section-intro h2 {
+        font-size: 24px;
+    }
+
+}
+
+/* Tablet layout */
+
+@media (min-width: 721px) and (max-width: 950px) {
+
+    .academic-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
